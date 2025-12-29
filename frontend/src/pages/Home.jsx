@@ -14,6 +14,7 @@ export default function Home() {
   const [steps, setSteps] = useState([]);
   const [finalAnswer, setFinalAnswer] = useState(null);
   const [finalCode, setFinalCode] = useState("");
+  const [finalOutput, setFinalOutput] = useState("");
   const [selectedAgentStep, setSelectedAgentStep] = useState(null);
 
   const handleRunTask = async () => {
@@ -23,6 +24,7 @@ export default function Home() {
     setSteps([]);
     setFinalAnswer(null);
     setFinalCode("");
+    
 
     try {
       const response = await runTask(query);
@@ -49,7 +51,7 @@ export default function Home() {
       const extractedCode =
         response.code || (parsedFinal && parsedFinal.code) || "";
       setFinalCode(extractedCode);
-
+      setFinalOutput(response.code_output || "");
       setSteps(response.steps || []);
     } catch (err) {
       alert("Backend error");
@@ -79,7 +81,7 @@ export default function Home() {
           {loading ? (
             <Loader />
           ) : (
-            <FinalAnswer answer={finalAnswer} code={finalCode} />
+            <FinalAnswer answer={finalAnswer} code={finalCode} code_output={finalOutput} />
           )}
         </div>
 

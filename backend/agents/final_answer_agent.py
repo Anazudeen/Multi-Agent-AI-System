@@ -3,7 +3,7 @@ import json, re
 from core.llm_openrouter import get_final_llm
 from core.utils import timestamp
 
-async def final_answer_agent(reasoning_json, research_json, query, used_agents):
+async def final_answer_agent(reasoning_json, research_json, coding_json, query, used_agents):
     """
     Final Answer Agent: Combines all outputs into clean JSON
     """
@@ -21,6 +21,7 @@ RULES:
 {{
   "final_answer": "Readable final explanation",
   "code": "",
+  "code_output": "",
   "rag_used": false,
   "used_agents": []
 }}
@@ -42,7 +43,8 @@ Return ONLY JSON:
         "key_points": research_json.get("key_points", []),
         "examples": research_json.get("examples", []),
         "sources": research_json.get("sources", []),
-        "code": reasoning_json.get("code", "")  # optional
+        "code": reasoning_json.get("code", ""),  # optional
+        "code_output": coding_json.get("content", {}).get("output", "") if coding_json else "",
     }
 
 

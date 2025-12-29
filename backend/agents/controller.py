@@ -49,7 +49,7 @@ async def run_task(query: str, use_rag: bool = False, include_code: bool = False
         log_step(coding)
         steps.append(coding)
         used_agents.append("coding_agent")
-        code_output = coding.get("output")
+        code_output = coding.get("content", {}).get("output")
         chart_base64 = coding.get("chart_base64")
         code_block = coding.get("content", {}).get("code")
         answer_type = "code"
@@ -58,6 +58,7 @@ async def run_task(query: str, use_rag: bool = False, include_code: bool = False
     final_answer_agent_output = await final_answer_agent(
         reasoning_json=parsed,
         research_json=research_content,
+        coding_json=coding if include_code or parsed.get("needs_code", False) else {},
         query=query,
         used_agents=used_agents
     )

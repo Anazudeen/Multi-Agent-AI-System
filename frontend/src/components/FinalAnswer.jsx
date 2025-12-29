@@ -1,7 +1,7 @@
 import React from "react";
 import "../styles/FinalAnswer.css";
 
-export default function FinalAnswer({ answer, code }) {
+export default function FinalAnswer({ answer, code, code_output }) {
   if (!answer) return <div className="final-placeholder">No answer yet.</div>;
 
   // If answer is a string (raw text)
@@ -57,11 +57,20 @@ export default function FinalAnswer({ answer, code }) {
       )}
 
       {code && (
-        <section>
-          <h3>Generated Code</h3>
-          <pre className="code-block">{code}</pre>
-        </section>
-      )}
+  <section>
+    <h3>Generated Code</h3>
+
+    <pre className="code-block">{code}</pre>
+
+    {code_output && (
+      <>
+        <h4 style={{ marginTop: "10px" }}>Output</h4>
+        <pre className="code-block">{code_output}</pre>
+      </>
+    )}
+  </section>
+)}
+
     </div>
   );
 }

@@ -13,7 +13,7 @@ class Settings:
 
     # Models
     RESEARCH_MODEL: str = "nvidia/nemotron-nano-12b-v2-vl:free"
-    REASONING_MODEL: str = "allenai/olmo-3.1-32b-think:free"
+    REASONING_MODEL: str = "nex-agi/deepseek-v3.1-nex-n1:free"
     CODING_MODEL: str = "mistralai/devstral-2512:free"
     FINAL_MODEL: str = "meta-llama/llama-3.3-70b-instruct:free"
 
