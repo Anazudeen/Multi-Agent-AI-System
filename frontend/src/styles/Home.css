@@ -1,0 +1,54 @@
+.main-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  display: flex;
+  gap: 12px;
+}
+
+.query-box {
+  flex: 1;
+  height: 90px;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+.run-btn {
+  width: 120px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.run-btn:hover {
+  background: #3f3ad6;
+}
+
+.content-split {
+  flex: 1;
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 180px);
+}
+
+.final-answer-panel {
+  flex: 3;
+  overflow-y: auto;
+}
+
+.agent-sidebar-wrapper {
+  flex: 1;
+  border-left: 1px solid #ddd;
+}

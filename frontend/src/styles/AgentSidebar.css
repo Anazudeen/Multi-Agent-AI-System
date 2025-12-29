@@ -1,0 +1,33 @@
+.agent-sidebar {
+  padding: 15px;
+  background-color: #f3f4f6;
+  border-right: 1px solid #ddd; 
+  min-height: 100vh;
+}
+
+
+.agent-sidebar-title {
+  margin-top: 0;
+}
+
+.agent-empty {
+  color: #777;
+  margin-top: 20px;
+}
+
+.agent-btn {
+  background-color: #3b82f6; /* Blue */
+  color: black; /* Black text */
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  text-align: left;
+}
+
+.agent-btn:hover {
+  background-color: #2563eb; /* darker blue */
+}

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Virtual environments
+venv/
+.env/
+.env.local
+*.env
+
+# RAG / Vector DB
+chroma/
+chroma_db/
+vector_store/
+*.chroma
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+*.cache
+
+# Backend
+*.pid
+*.sock
+
+# FastAPI static files
+staticfiles/
+
+# Byte-compiled
+*.egg-info/
+.eggs/
+
+# Docker
+*.pid

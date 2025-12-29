@@ -1,0 +1,59 @@
+.final-card {
+  background: #ffffff;          /* pure white background */
+  padding: 25px;                /* slightly more padding */
+  border-radius: 12px;          /* a bit more rounded corners */
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* subtle shadow */
+  margin-bottom: 20px;
+}
+
+.final-title {
+  font-size: 24px;              /* slightly bigger */
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+.final-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.final-card section {
+  margin-top: 15px;
+}
+
+.final-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.final-card ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.final-card li {
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.code-block {
+  margin-top: 12px;
+  padding: 14px;
+  background: #1e1e1e;
+  color: #dcdcdc;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: "Fira Code", monospace;
+  overflow-x: auto;
+}
+
+.final-placeholder {
+  padding: 20px;
+  color: #777;
+  font-style: italic;
+}
