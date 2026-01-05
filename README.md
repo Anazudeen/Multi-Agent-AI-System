@@ -18,6 +18,49 @@ A fully automated multi-agent pipeline that performs research, reasoning, RAG re
 - 🎨 Frontend UI – React-based chat interface with agent history & modals
 
 ---
+##  Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/final-answer.png" width="220"/><br/>
+      <b>Final Answer</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/code-generation.png" width="220"/><br/>
+      <b>Code Generation</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/code-output.png" width="220"/><br/>
+      <b>Code Output</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/agents-view.png" width="220"/><br/>
+      <b>Agents View</b>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="screenshots/agent-research-output.png" width="220"/><br/>
+      <b>Research Agent</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/agent-reasoning-plan.png" width="220"/><br/>
+      <b>Reasoning Agent</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/agent-code-execution.png" width="220"/><br/>
+      <b>Coding Agent</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/agent-final-response.png" width="220"/><br/>
+      <b>Final Answer Agent</b>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## Tech Stack
 
